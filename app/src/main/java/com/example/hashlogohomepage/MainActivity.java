@@ -24,7 +24,6 @@ import com.google.firebase.auth.FirebaseAuth;
 public class MainActivity extends AppCompatActivity {
 
     private FirebaseAuth mAuth;
-    private AdminManager adminManager;
     private String userEmail;
     private String userName;
 
@@ -41,18 +40,18 @@ public class MainActivity extends AppCompatActivity {
         });
 
         mAuth = FirebaseAuth.getInstance();
-        adminManager = AdminManager.getInstance(this);
+        AdminManager adminManager = AdminManager.getInstance(this);
 
         userEmail = adminManager.getCurrentEmail();
         userName = adminManager.getCurrentName();
 
-        // 1. Welcome Subtext Logic
+        // 1. Welcome Subtext Logic using String resources
         TextView tvWelcomeSub = findViewById(R.id.main_welcome_sub);
         if (tvWelcomeSub != null) {
             if (adminManager.isNewUserSession()) {
-                tvWelcomeSub.setText("Welcome New User! ✨");
+                tvWelcomeSub.setText(R.string.welcome_new_user);
             } else {
-                tvWelcomeSub.setText("Welcome back, " + userName + "! 👋");
+                tvWelcomeSub.setText(getString(R.string.welcome_back_user, userName));
             }
         }
 
@@ -146,7 +145,8 @@ public class MainActivity extends AppCompatActivity {
     private void changeChildTextColors(View view, int titleColor, int subColor) {
         if (view instanceof ViewGroup) {
             ViewGroup group = (ViewGroup) view;
-            for (int i = 0; i < group.getChildCount(); i++) {
+            int count = group.getChildCount();
+            for (int i = 0; i < count; i++) {
                 changeChildTextColors(group.getChildAt(i), titleColor, subColor);
             }
         } else if (view instanceof TextView && !(view instanceof Button)) {

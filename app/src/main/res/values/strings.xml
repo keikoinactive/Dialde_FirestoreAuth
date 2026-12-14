@@ -1,6 +1,8 @@
 <resources>
     <string name="app_name">HashBox</string>
     <string name="welcome">Welcome back 👋</string>
+    <string name="welcome_new_user">Welcome New User! ✨</string>
+    <string name="welcome_back_user">Welcome back, %1$s! 👋</string>
     <string name="user_name">Alex Rivera</string>
 
     <string name="storage_info">Cloud Storage Overview</string>
