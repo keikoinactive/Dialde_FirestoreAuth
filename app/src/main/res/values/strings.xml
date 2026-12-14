@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">HashBox</string>
+    <string name="welcome">Welcome back 👋</string>
+    <string name="user_name">Alex Rivera</string>
+
+    <string name="storage_info">Cloud Storage Overview</string>
+    <string name="storage_used">2.4 GB of 10 GB used (24%)</string>
+    <string name="badge_storage_used">24% Used</string>
+    <string name="btn_upload">Upload File</string>
+    <string name="btn_view_files">Manage Vault</string>
+    <string name="btn_super_button">superButton (Upload)</string>
+    <string name="btn_second_button">secondButton (Manage)</string>
+
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_vault">My Vault</string>
+    <string name="action_vault_desc">124 Items</string>
+
+    <string name="action_cloud">Cloud Sync</string>
+    <string name="action_cloud_desc">Synced</string>
+
+    <string name="action_analytics">Analytics</string>
+    <string name="action_analytics_desc">Storage 24%</string>
+
+    <string name="action_security">Security</string>
+    <string name="action_security_desc">Protected</string>
+
+    <string name="recent_files">Recent Activity</string>
+    <string name="see_all">See All</string>
+
+    <string name="file_1_title">project_backup_2026.hash</string>
+    <string name="file_1_info">Vault File • 2.4 MB • 10 mins ago</string>
+
+    <string name="file_2_title">notes_and_ideas.txt</string>
+    <string name="file_2_info">Document • 12 KB • 2 hrs ago</string>
+
+    <string name="file_3_title">design_assets.zip</string>
+    <string name="file_3_info">Archive • 45.8 MB • Yesterday</string>
+
+    <string name="btn_open">Open</string>
+    <string name="btn_download">Download</string>
+    <string name="fab_upload">Upload</string>
+
+    <string name="nav_search">Search Icon</string>
+    <string name="search_hint">Search files, vaults or hashes&#8230;</string>
+
+    <string name="title_second_activity">Second Activity Screen</string>
+    <string name="desc_second_activity">You successfully navigated using Intent and OnClickListener!</string>
+    <string name="btn_back_home">Back to Homepage</string>
+
+    <!-- Auth Strings -->
+    <string name="title_login">Sign In</string>
+    <string name="subtitle_login">Enter your credentials to access HashBox</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register Account</string>
+    <string name="nav_to_register">Don&#8217;t have an account? Register</string>
+    <string name="nav_to_login">Already have an account? Sign In</string>
+    <string name="title_register">Create Account</string>
+    <string name="subtitle_register">Sign up for secure HashBox cloud storage</string>
+    <string name="btn_logout">Logout</string>
+</resources>
